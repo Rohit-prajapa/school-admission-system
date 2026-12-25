@@ -1,6 +1,7 @@
-# Maven
-target/
-!.mvn/wrapper/maven-wrapper.jar
+
+# Java / Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
 
 # IDE
 .idea/
@@ -14,10 +15,24 @@ target/
 .env
 .env.*
 !.env.example
+application-local.yaml
+application-local.yml
 
 # Logs
 *.log
+logs/
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Frontend / Node.js
+node_modules/
+.next/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp

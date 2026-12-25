@@ -1,3 +1,4 @@
+
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5436/school_admission?options=-c%20TimeZone=UTC
@@ -13,3 +14,9 @@ spring:
       hibernate:
         jdbc:
           time_zone: UTC
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
